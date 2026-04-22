@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+
+<html lang="zh-Hant">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>搜狗網 SOGO.TW</title>
+
+    <!-- bootstrapping -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.1/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-F3w7mX95PdgyTmZZMECAngseQB83DfGTowi0iMjiWaeVhAn4FJkqJByhZMI3AhiU"
+      crossorigin="anonymous"
+    />
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.1/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-/bQdsTh/da6pkI1MST/rWKFNjaCP5gBSY4sEBT38Q/9RBh9AH40zEOg7Hlq2THRZ"
+      crossorigin="anonymous"
+    ></script>
+  </head>
+
+  <body>
+    <!-- 主要 -->
+    <div class="px-4 py-5 my-5 text-center">
+      <img class="hero-img" src="/images/images.jfif" alt="狗子走丟了.." />
+      <h1 class="display-5 fw-bold">搜狗網SOGO.TW</h1>
+      <h1 class="display-5 fw-bold">Dog Search Engine 🐶</h1>
+      <div class="col-lg-6 mx-auto">
+        <p class="lead mb-4">
+          2026台灣最狗的網站，由一群狗子建立! 全臺最狗的平台!
+          在這裡，你可以快速找到各種可愛的狗狗圖片。
+          不論是柴犬、哈士奇、黃金獵犬，還是你意想不到的品種，
+          只要搜尋，就能一次看到滿滿的狗狗！ 搜狗網的目標很簡單：
+        </p>
+        <h5>👉讓你每一次點擊，都能被狗狗治癒一下。</h5>
+        <div class="d-grid gap-2 d-sm-flex justify-content-sm-center">
+          <form action="/search" method="GET">
+            <input name="breed" placeholder="輸入狗品種 ex.husky" />
+            <a
+              href="/search"
+              type="button"
+              class="btn btn-primary btn-lg px-4 gap-3"
+            >
+              搜尋
+            </a>
+          </form>
+        </div>
+      </div>
+    </div>
+
+    <!-- 底部 -->
+    <div class="container">
+      <footer
+        class="d-flex flex-wrap justify-content-between align-items-center py-3 my-4 border-top"
+      >
+        <div class="col-md-4 d-flex align-items-center">
+          <a
+            href="/"
+            class="mb-3 me-2 mb-md-0 text-muted text-decoration-none lh-1"
+          >
+            <svg class="bi" width="30" height="24">
+              <use xlink:href="#bootstrap"></use>
+            </svg>
+          </a>
+          <span class="text-muted">© 2026 三民高中輔導處</span>
+        </div>
+
+        <ul class="nav col-md-4 justify-content-end list-unstyled d-flex">
+          <li class="ms-3">
+            <a class="text-muted" href="#"
+              ><svg class="bi" width="24" height="24">
+                <use xlink:href="#twitter"></use></svg
+            ></a>
+          </li>
+          <li class="ms-3">
+            <a class="text-muted" href="#"
+              ><svg class="bi" width="24" height="24">
+                <use xlink:href="#instagram"></use></svg
+            ></a>
+          </li>
+          <li class="ms-3">
+            <a class="text-muted" href="#"
+              ><svg class="bi" width="24" height="24">
+                <use xlink:href="#facebook"></use></svg
+            ></a>
+          </li>
+        </ul>
+      </footer>
+    </div>
+  </body>
+</html>

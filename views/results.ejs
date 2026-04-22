@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+
+<html lang="zh-Hant">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>搜狗網 SOGO.TW</title>
+
+    <!-- css for pic -->
+     <style>
+.result-img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.btn-purple {
+  background-color: #6f42c1;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 10px;
+  transition: 0.2s;
+}
+
+.btn-purple:hover {
+  background-color: #5a32a3;
+  color: rgb(250, 250, 250);
+  transform: translateY(-2px);
+}
+</style>
+        <!-- bootstrapping -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.1/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-F3w7mX95PdgyTmZZMECAngseQB83DfGTowi0iMjiWaeVhAn4FJkqJByhZMI3AhiU"
+      crossorigin="anonymous"
+    />
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.1/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-/bQdsTh/da6pkI1MST/rWKFNjaCP5gBSY4sEBT38Q/9RBh9AH40zEOg7Hlq2THRZ"
+      crossorigin="anonymous"
+    ></script>
+  </head>
+
+  <body>
+
+    <!-- 分頁 -->
+   <div class="container mt-4">
+
+  <h1 class="mb-4">搜尋結果：<%= breed %></h1>
+
+  <% images.forEach(img => { %>
+
+    <div class="card mb-3 shadow-sm">
+      <div class="row g-0 align-items-center">
+
+        <!-- 左邊圖片 -->
+        <div class="col-md-4">
+          <img src="<%= img %>" class="img-fluid result-img" />
+        </div>
+
+        <!-- 右邊文字 -->
+        <div class="col-md-8">
+          <div class="card-body">
+            <h5 class="card-title">可愛狗狗</h5>
+            <p class="card-text">
+              Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolorum, debitis quod dicta non sapiente dolor blanditiis reiciendis sit illum modi voluptatum itaque optio aut doloribus, sint esse, illo minus expedita?
+            </p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+  <% }) %>
+
+</div>
+
+    <br />
+    <!-- 底部按鈕 -->
+    <div class="container text-center my-4">
+
+  <a href="/" class="btn btn-purple mx-2">
+    回首頁
+  </a>
+
+  <a href="/search" class="btn btn-purple mx-2">
+    給我更多狗
+  </a>
+
+</div>
+  </body>
+
+    <!-- 底部 -->
+    <div class="container">
+      <footer
+        class="d-flex flex-wrap justify-content-between align-items-center py-3 my-4 border-top"
+      >
+        <div class="col-md-4 d-flex align-items-center">
+          <a
+            href="/"
+            class="mb-3 me-2 mb-md-0 text-muted text-decoration-none lh-1"
+          >
+            <svg class="bi" width="30" height="24">
+              <use xlink:href="#bootstrap"></use>
+            </svg>
+          </a>
+          <span class="text-muted">© 2026 三民高中輔導處</span>
+        </div>
+
+        <ul class="nav col-md-4 justify-content-end list-unstyled d-flex">
+          <li class="ms-3">
+            <a class="text-muted" href="#"
+              ><svg class="bi" width="24" height="24">
+                <use xlink:href="#twitter"></use></svg
+            ></a>
+          </li>
+          <li class="ms-3">
+            <a class="text-muted" href="#"
+              ><svg class="bi" width="24" height="24">
+                <use xlink:href="#instagram"></use></svg
+            ></a>
+          </li>
+          <li class="ms-3">
+            <a class="text-muted" href="#"
+              ><svg class="bi" width="24" height="24">
+                <use xlink:href="#facebook"></use></svg
+            ></a>
+          </li>
+        </ul>
+      </footer>
+    </div>
+</html>
